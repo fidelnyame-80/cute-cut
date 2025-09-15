@@ -15,10 +15,11 @@
     <div class="max-w-6xl mx-auto flex justify-between items-center px-4">
       <h1 class="text-2xl font-bold">Cute Cut</h1>
       <div id="hamburgerMenu" class="space-y-2 lg:hidden">
-                <div id="ham0" class="bg-white w-10 h-1 rounded-[20px] transition-transform "></div>
-                <div id="ham1" class="bg-white w-10 h-1 rounded-[20px]  transition-transform  duration-200"></div>
-                <div id="ham2" class="bg-white w-10 h-1 rounded-[20px] transition-transform  duration-200"></div>
-            </div>
+        <div id="ham0" class="bg-white w-10 h-1 rounded-[20px] transition-transform "></div>
+        <div id="ham1" class="bg-white w-10 h-1 rounded-[20px]  transition-transform  duration-200"></div>
+        <div id="ham2" class="bg-white w-10 h-1 rounded-[20px] transition-transform  duration-200"></div>
+      </div>
+
       <nav class="space-x-6 hidden lg:inline">
         <a href="#services" class="hover:underline">Services</a>
         <a href="#prices" class="hover:underline">Prices</a>
@@ -27,26 +28,33 @@
     </div>
   </header>
 
+  <!-- drop down menu for the navbar -->
+  <div id="hamMenuList" class="w-full flex justify-end hidden ">
+    <div class="lg:inline flex flex-col z-20 bg-white p-5 absolute">
+      <a href="#services" class="hover:underline">Services</a>
+      <a href="#prices" class="hover:underline">Prices</a>
+      <a href="#contact" class="hover:underline">Contact</a>
+    </div>
+  </div>
   <!-- Hero -->
   <section class="relative bg-gray-100 w-full h-[80vh] flex items-center justify-center text-center">
-  <!-- Background image -->
-  <img src="https://images.pexels.com/photos/2076932/pexels-photo-2076932.jpeg" 
-       alt="place" 
-       class="absolute inset-0 w-full h-full object-cover">
+    <!-- Background image -->
+    <img src="https://images.pexels.com/photos/2076932/pexels-photo-2076932.jpeg" alt="place"
+      class="absolute inset-0 w-full h-full object-cover">
 
-  <!-- Overlay (dark tint for readability) -->
-  <div class="absolute inset-0 bg-black/40"></div>
+    <!-- Overlay (dark tint for readability) -->
+    <div class="absolute inset-0 bg-black/40"></div>
 
-  <!-- Text content -->
-  <div class="relative z-10 text-white px-4">
-    <h2 class="text-4xl md:text-5xl font-extrabold">Welcome to Cute Cut</h2>
-    <p class="mt-4 text-lg md:text-xl">Sharp styles, smooth fades, and clean cuts just for you.</p>
+    <!-- Text content -->
+    <div class="relative z-10 text-white px-4">
+      <h2 class="text-4xl md:text-5xl font-extrabold">Welcome to Cute Cut</h2>
+      <p class="mt-4 text-lg md:text-xl">Sharp styles, smooth fades, and clean cuts just for you.</p>
 
-  <button class="bg-amber-500 p-2 mt-2 animate-bounce">
-    Book Now
-  </button>
-  </div>
-</section>
+      <button class="bg-amber-500 p-2 mt-2 animate-bounce">
+        Book Now
+      </button>
+    </div>
+  </section>
 
 
   <!-- Price List -->
@@ -56,35 +64,31 @@
     <div class="grid md:grid-cols-3 gap-6">
       <!-- Kids -->
       <div class="relative bg-white rounded-xl shadow overflow-hidden text-center h-[20rem]">
-  <!-- Background image -->
-  <img 
-    src="https://i.pinimg.com/1200x/20/6d/0c/206d0cc0a2652134e0be2a6b6ad8d76d.jpg" 
-    alt="Kids Cut" 
-    class="absolute inset-0 w-full h-full object-cover opacity-70">
+        <!-- Background image -->
+        <img src="https://i.pinimg.com/1200x/20/6d/0c/206d0cc0a2652134e0be2a6b6ad8d76d.jpg" alt="Kids Cut"
+          class="absolute inset-0 w-full h-full object-cover opacity-70">
 
-  <!-- Text content -->
-  <div class="relative p-6">
-    <h4 class="text-xl font-semibold">Kids Cut</h4>
-    <p class="text-2xl font-bold text-red-600 mt-2">GHC 50</p>
-  </div>
-</div>
+        <!-- Text content -->
+        <div class="relative p-6">
+          <h4 class="text-xl font-semibold">Kids Cut</h4>
+          <p class="text-2xl font-bold text-red-600 mt-2">GHC 50</p>
+        </div>
+      </div>
 
 
       <!-- Adults -->
       <div class="relative bg-white rounded-xl shadow overflow-hidden text-center h-[20rem]">
-  <!-- Background image -->
-  <img 
-    src="https://i.pinimg.com/736x/21/f1/19/21f1198f6e91b7501998112ae3d50482.jpg" 
-    alt="Adults Cut" 
-    class="absolute inset-0 w-full h-full object-cover opacity-70">
+        <!-- Background image -->
+        <img src="https://i.pinimg.com/736x/21/f1/19/21f1198f6e91b7501998112ae3d50482.jpg" alt="Adults Cut"
+          class="absolute inset-0 w-full h-full object-cover opacity-70">
 
-  <!-- Text content -->
-  <div class="relative p-6">
-    <h4 class="text-xl font-semibold">Adult Cut</h4>
-    <p class="text-2xl font-bold text-red-600 mt-2">GHC 100</p>
-  </div>
-</div>
-      
+        <!-- Text content -->
+        <div class="relative p-6">
+          <h4 class="text-xl font-semibold">Adult Cut</h4>
+          <p class="text-2xl font-bold text-red-600 mt-2">GHC 100</p>
+        </div>
+      </div>
+
       <!-- <div class="bg-white rounded-xl shadow p-6 text-center">
         <h4 class="text-xl font-semibold"></h4>
         <p class="text-2xl font-bold text-red-600 mt-2"></p>
@@ -92,54 +96,51 @@
 
       <!-- Beard Trim -->
       <div class="relative bg-white rounded-xl shadow overflow-hidden text-center h-[20rem]">
-  <!-- Background image -->
-  <img 
-    src="https://i.pinimg.com/1200x/f6/93/85/f693851d700b007aa70a88dd240093e6.jpg" 
-    alt="Adults Cut" 
-    class="absolute inset-0 w-full h-full object-cover opacity-70">
+        <!-- Background image -->
+        <img src="https://i.pinimg.com/1200x/f6/93/85/f693851d700b007aa70a88dd240093e6.jpg" alt="beard trim"
+          class="absolute inset-0 w-full h-full object-cover opacity-70">
 
-  <!-- Text content -->
-  <div class="relative p-6">
-    <h4 class="text-xl font-semibold">Beard Trim</h4>
-    <p class="text-2xl font-bold text-red-600 mt-2">GHC 80</p>
-  </div>
-</div>
-
-      
-      <!-- <div class="bg-white rounded-xl shadow p-6 text-center">
-        <h4 class="text-xl font-semibold"></h4>
-        <p class="text-2xl font-bold text-red-600 mt-2">GHC 200</p>
-      </div> -->
+        <!-- Text content -->
+        <div class="relative p-6">
+          <h4 class="text-xl font-semibold">Beard Trim</h4>
+          <p class="text-2xl font-bold text-red-600 mt-2">GHC 80</p>
+        </div>
+      </div>
 
       <!-- Perm Cut -->
-         <div class="relative bg-white rounded-xl shadow overflow-hidden text-center h-[20rem]">
-  <!-- Background image -->
-  <img 
-    src="https://i.pinimg.com/1200x/f6/93/85/f693851d700b007aa70a88dd240093e6.jpg" 
-    alt="Adults Cut" 
-    class="absolute inset-0 w-full h-full object-cover opacity-70">
+      <div class="relative bg-white rounded-xl shadow overflow-hidden text-center h-[20rem]">
+        <!-- Background image -->
+        <img src="https://i.pinimg.com/1200x/67/83/e1/6783e1e4b89e035fda3553f601a9c174.jpg" alt="Adults Cut"
+          class="absolute inset-0 w-full h-full object-cover opacity-70">
 
-  <!-- Text content -->
-  <div class="relative p-6">
-    <h4 class="text-xl font-semibold">Perm Cut</h4>
-    <p class="text-2xl font-bold text-red-600 mt-2">GHC 200</p>
-  </div>
-</div>
+        <!-- Text content -->
+        <div class="relative p-6">
+          <h4 class="text-xl font-semibold">Perm Cut</h4>
+          <p class="text-2xl font-bold text-red-600 mt-2">GHC 200</p>
+        </div>
+      </div>
 
       <!-- Deluxe Package -->
-      <div class="bg-white rounded-xl shadow p-6 text-center md:col-span-2">
-        <h4 class="text-xl font-semibold">Deluxe Package</h4>
-        <p class="text-2xl font-bold text-red-600 mt-2">GHC 300</p>
+      <div class="relative bg-white rounded-xl shadow overflow-hidden text-center h-[20rem]">
+        <!-- Background image -->
+        <img src="https://i.pinimg.com/736x/3d/54/be/3d54be5bb955efa4bc77f8b04a1918cb.jpg" alt="Deluxe package"
+          class="absolute inset-0 w-full h-full object-cover opacity-70">
+
+        <!-- Text content -->
+        <div class="relative p-6">
+          <h4 class="text-xl font-semibold">Deluxe Package (Express Home Service)</h4>
+          <p class="text-2xl font-bold text-red-600 mt-2">GHC 300</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="bg-red-600 text-white py-12">
+  <section id="contact" class="bg-amber-500 text-white py-12">
     <div class="max-w-6xl mx-auto text-center px-4">
       <h3 class="text-3xl font-bold">Book Your Appointment</h3>
-      <p class="mt-2">Call us at <span class="font-semibold">+233 24 123 4567</span></p>
-      <p class="mt-1">Or visit us at East Legon, Accra</p>
+      <p class="mt-2">Call us at <span class="font-semibold">+233 27 752 8718</span></p>
+      <p class="mt-1">Or visit us at Oyibi, Accra</p>
     </div>
   </section>
 
@@ -147,7 +148,7 @@
   <footer class="bg-gray-900 text-gray-400 text-center py-6">
     <p>&copy; 2025 Cute Cut Barber Shop. All rights reserved.</p>
   </footer>
-
+  <script src="index.js"></script>
 </body>
 
 </html>
